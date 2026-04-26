@@ -1,0 +1,31 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "ui": "stream",
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "inputs": ["$TURBO_DEFAULT$", ".env*"],
+      "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "format": {
+      "dependsOn": ["^format"]
+    },
+    "fix": {
+      "dependsOn": ["^fix"]
+    },
+    "check": {
+      "dependsOn": ["^check"]
+    },
+    "lint": {
+      "dependsOn": ["^lint"]
+    },
+    "check-types": {
+      "dependsOn": ["^check-types"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    }
+  },
+  "globalEnv": ["NODE_ENV", "AWS_BUCKET_NAME", "AWS_SECRET_ACCESS_KEY", "PASS_SECRET", "ACCESS_TOKEN_SECRET", "REFRESH_TOKEN_SECRET", "AWS_REGION", "AWS_ACCESS_KEY_ID"]
+}

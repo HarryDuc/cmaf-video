@@ -1,0 +1,27 @@
+{
+  "name": "@repo/types",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./index.ts"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@types/express": "^5.0.0",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.13.14",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "5.5.4"
+  },
+  "scripts": {
+    "format": "prettier --write \"src/**/*.ts\" \"*.ts\"",
+    "lint": "eslint \"**/*.ts\" --max-warnings 0",
+    "fix": "eslint  \"**/*.ts\" --fix --max-warnings 0",
+    "check": "prettier --check \"**/*.{ts,tsx,md}\""
+  }
+}

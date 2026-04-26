@@ -1,0 +1,4 @@
+{
+  "./apps/**/*.{ts,tsx,js,jsx}": ["prettier --write", "eslint --fix"],
+  "./packages/**/*.{ts,tsx,js,jsx}": ["prettier --write", "eslint --fix"]
+}
